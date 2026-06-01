@@ -253,25 +253,42 @@
 
 <div align="center">
 
-```
-┌──────────────────────────────────────────────────────────────┐
-│                                                              │
-│   yazan@neural-core:~$ whoami                                │
-│   > AI, Automation & MLOps Engineer                          │
-│                                                              │
-│   yazan@neural-core:~$ cat interests.txt                     │
-│   > Deep Learning · NLP · Computer Vision · Cybersecurity    │
-│   > MLOps · Real-Time Inference · Autonomous Pipelines       │
-│                                                              │
-│   yazan@neural-core:~$ echo $CONTACT                         │
-│   > github.com/YazanAi-Dev3                        │
-│                                                              │
-│   yazan@neural-core:~$ echo $STATUS                          │
-│   > Building the next generation of intelligent systems. _   │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
-```
+<!-- Holographic Terminal Frame -->
+<div style="
+  display: inline-block;
+  background: rgba(13, 17, 23, 0.85);
+  border: 1.5px solid rgba(0, 240, 255, 0.5);
+  border-radius: 16px;
+  padding: 28px 40px;
+  box-shadow:
+    0 0 15px rgba(0, 240, 255, 0.15),
+    0 0 40px rgba(0, 240, 255, 0.06),
+    inset 0 0 30px rgba(0, 240, 255, 0.03);
+">
 
+<!-- Typing animation — commands (cyan) -->
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2500&pause=800&color=00F0FF&multiline=true&repeat=true&width=620&height=280&lines=%24+yazan%40neural-core%3A~%24+whoami;%3E+AI%2C+Automation+%26+MLOps+Engineer;%E2%80%83;%24+yazan%40neural-core%3A~%24+cat+interests.txt;%3E+Deep+Learning+%C2%B7+NLP+%C2%B7+Computer+Vision+%C2%B7+Cybersecurity;%3E+MLOps+%C2%B7+Real-Time+Inference+%C2%B7+Autonomous+Pipelines;%E2%80%83;%24+yazan%40neural-core%3A~%24+echo+%24STATUS;%3E+Building+the+next+generation+of+intelligent+systems.+_" alt="Terminal Animation" />
+</a>
+
+</div>
+
+</div>
+
+<br/>
+
+<!-- ─── SOCIALS & CONTACT ───────────────────────────────────────────────────── -->
+
+<div align="center">
+  <a href="mailto:yazanaidev3@gmail.com">
+    <img src="https://img.shields.io/badge/yazanaidev3@gmail.com-0d1117?style=for-the-badge&logo=minutemailer&logoColor=00F0FF" alt="Email"/>
+  </a>
+  <!-- <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" />
+  </a> -->
+  <!-- <a href="https://x.com/YOUR_TWITTER">
+    <img src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=00F0FF" alt="X (Twitter)" />
+  </a> -->
 </div>
 
 <br/>
