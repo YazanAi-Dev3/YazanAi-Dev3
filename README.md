@@ -16,8 +16,9 @@
 
 <br/>
 
-**I architect AI systems that operate at the intersection of deep learning, cybersecurity, and real-time inference.**  
-**Engineering autonomous intelligence pipelines — from raw data to production-grade systems.**
+<a href="https://github.com/YazanAi-Dev3">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=4000&pause=2000&color=8b949e&center=true&vCenter=true&multiline=true&repeat=true&width=1000&height=80&lines=I+architect+AI+systems+that+operate+at+the+intersection+of+deep+learning%2C+cybersecurity%2C+and+real-time+inference.;Engineering+autonomous+intelligence+pipelines+%E2%80%94+from+raw+data+to+production-grade+systems." alt="Sub-title Typing SVG" />
+</a>
 
 <br/>
 
