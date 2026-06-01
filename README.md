@@ -36,7 +36,7 @@
 
 <div align="center">
 
-<img src="obsidian-graph.gif" alt="Obsidian Vault Neural Graph" width="720px" style="border: 2px solid #00f0ff; border-radius: 12px; box-shadow: 0 0 20px rgba(0, 240, 255, 0.4), 0 0 60px rgba(0, 240, 255, 0.15); padding: 4px;"/>
+<img src="neural-graph.svg" width="100%" alt="Neural Knowledge Graph" style="border: 2px solid #00f0ff; border-radius: 12px; box-shadow: 0 0 20px rgba(0, 240, 255, 0.4), 0 0 60px rgba(0, 240, 255, 0.15); padding: 4px;"/>
 
 <br/><br/>
 
