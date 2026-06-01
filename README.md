@@ -267,7 +267,7 @@
 ">
 
 <!-- Typing animation — commands (cyan) -->
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/YazanAi-Dev3">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2500&pause=800&color=00F0FF&multiline=true&repeat=true&width=620&height=280&lines=%24+yazan%40neural-core%3A~%24+whoami;%3E+AI%2C+Automation+%26+MLOps+Engineer;%E2%80%83;%24+yazan%40neural-core%3A~%24+cat+interests.txt;%3E+Deep+Learning+%C2%B7+NLP+%C2%B7+Computer+Vision+%C2%B7+Cybersecurity;%3E+MLOps+%C2%B7+Real-Time+Inference+%C2%B7+Autonomous+Pipelines;%E2%80%83;%24+yazan%40neural-core%3A~%24+echo+%24STATUS;%3E+Building+the+next+generation+of+intelligent+systems.+_" alt="Terminal Animation" />
 </a>
 
