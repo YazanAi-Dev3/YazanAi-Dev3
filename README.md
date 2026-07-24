@@ -20,11 +20,7 @@
 
 <br/>
 
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-00f0ff?style=flat-square&labelColor=0d1117)
-![Local-First LLMs](https://img.shields.io/badge/Local--First_LLMs-7c3aed?style=flat-square&labelColor=0d1117)
-![Arabic NLP](https://img.shields.io/badge/Arabic_NLP-00f0ff?style=flat-square&labelColor=0d1117)
-![MLOps](https://img.shields.io/badge/MLOps-7c3aed?style=flat-square&labelColor=0d1117)
-![Computer Vision](https://img.shields.io/badge/Computer_Vision-00f0ff?style=flat-square&labelColor=0d1117)
+<code>Agentic AI</code> &nbsp;·&nbsp; <code>Local-First LLMs</code> &nbsp;·&nbsp; <code>Arabic NLP</code> &nbsp;·&nbsp; <code>MLOps</code> &nbsp;·&nbsp; <code>Computer Vision</code>
 
 </div>
 
@@ -32,18 +28,15 @@
 
 ## `whoami`
 
-I engineer AI systems where a language model **proposes** and the server **verifies** — so nothing reaches a database, a user, or production without being grounded, authorized, and checked. My focus is the hard, underserved edge of applied AI:
+I'm an AI engineer who builds complete systems, not demos — I take an idea from raw data through model training and evaluation into a deployed service people actually use. I work across the whole modern AI stack and move fluidly between its layers: agentic LLM systems and RAG, deep learning for vision and language, speech, classical machine learning, and the backend and MLOps that put it all into production.
 
-- **🤖 Agentic systems** with real trust boundaries — deterministic orchestration, tool sandboxing, self-verification, and full audit trails.
-- **🔒 Local-first / sovereign AI** — full agentic pipelines running offline on **≤4 GB VRAM**, for privacy-critical and low-cost deployments.
-- **🌐 Arabic-native AI** — sentiment, poetry prosody, dialect-aware speech, and consumer-safety systems for a market most tools ignore.
-- **👁️ Deep learning at large** — multi-task medical imaging, video understanding, multimodal forensics, and explainable AI.
+What I care about is building things that hold up in the real world. My agents run on genuine trust boundaries — the model *proposes* and the server *verifies*, so nothing reaches a user or a database ungrounded or unauthorized. I get ambitious systems to run cheaply and privately, down to full agentic pipelines on **≤ 4 GB VRAM** with no cloud dependency at all. And I bring uncommon depth to Arabic-language AI, from dialect-aware speech to classical prosody — a space most tools treat as an afterthought.
 
-> Portfolio of **25+ end-to-end systems** — every one taken from raw data to a working, deployed service.
+Give me a problem that has to be **accurate, auditable, and affordable at the same time** — that's exactly where I do my best work.
 
 ---
 
-## 🧠 Flagship Systems
+## Flagship Systems
 
 > My two largest bodies of work are **private / proprietary**. Their engineering is summarized here; architecture walkthroughs are available on request.
 
@@ -51,7 +44,7 @@ I engineer AI systems where a language model **proposes** and the server **verif
 <tr>
 <td width="50%" valign="top">
 
-### 🔊 Arabic Voice Agent Gateway
+### Arabic Voice Agent Gateway
 `private` · **~36K LOC · 112 modules**
 
 A **server-authoritative orchestration gateway** for a real-time Arabic voice agent operating on live business data. The model may *request* work, but every read and write is validated, authorized, previewed, confirmed by voice, and committed **by the server — never by the model.**
@@ -66,10 +59,10 @@ A **server-authoritative orchestration gateway** for a real-time Arabic voice ag
 </td>
 <td width="50%" valign="top">
 
-### 🧩 Local-First Agentic RAG — `v1.0.0`
+### Local-First Agentic RAG — `v1.0.0`
 `private` · **~7.5K LOC + React UI · 11 test suites**
 
-A fully **local** agentic RAG system around a **≤4B-parameter LLM** — runs offline on 4 GB VRAM, yet ships production-grade retrieval and safety.
+A fully **local** agentic RAG system around a **≤ 4B-parameter LLM** — runs offline on 4 GB VRAM, yet ships production-grade retrieval and safety.
 
 - **Hybrid retrieval:** BGE-M3 dense + sparse → Reciprocal Rank Fusion → cross-encoder rerank → MMR → HyDE.
 - **Corrective RAG (CRAG)** with web fallback + **sentence-level groundedness verification** — both fail *closed*.
@@ -77,7 +70,7 @@ A fully **local** agentic RAG system around a **≤4B-parameter LLM** — runs o
 - **Sandboxed tools:** OS-enforced memory/time limits beneath fail-closed AST validation; full SQLite audit log.
 - Engineered to a documented standard: **SDD · LLD · ADRs** + a living-docs workflow.
 
-<sub>*The definitive build. An earlier public prototype explored a deterministic state-machine variant; **v1.0.0** is the mature, refined successor.*</sub>
+<sub>*The definitive build. An earlier prototype explored a deterministic state-machine variant; **v1.0.0** is the mature, refined successor.*</sub>
 
 </td>
 </tr>
@@ -85,58 +78,34 @@ A fully **local** agentic RAG system around a **≤4B-parameter LLM** — runs o
 
 ---
 
-## 🚀 Featured Projects
+## In Production
 
-<table>
-<tr>
-<td width="50%" valign="top">
+> Not the most sophisticated system here — but the one **serving real users today**. Kept private (delivered commercial work), summarized fairly below.
 
-#### [🩺 Burn Severity — SSL → MTL → API](https://github.com/YazanAi-Dev3/Burn-Severity-MTL-API)
-SimSiam self-supervised pre-training → dual-head multi-task ResNet50 → FastAPI.
-`Detection F1 0.9717` · `Severity F1 0.8723`
+### AI Music Generation Bot &nbsp;·&nbsp; `private`
 
-</td>
-<td width="50%" valign="top">
+A subscription-based Telegram product that turns prompts into songs, lyrics, covers, stems, and music videos through an external generation API — wrapped in the full machinery of a real SaaS, not a throwaway script.
 
-#### [🎬 Human Action Recognition (TSM)](https://github.com/YazanAi-Dev3/Human-Action-Recognition)
-TSM on UCF-101 with async FastAPI inference, JWT/RBAC, analytics dashboard.
-`92.4% Top-1 @ 27.6 FPS` · `6.7× faster than I3D`
+- **Async webhook-callback architecture** — the aiogram bot submits generation jobs; a FastAPI backend receives the callbacks, processes them in the background, and streams the finished audio/video back to the user, so the bot never blocks.
+- **Eight generation flows** — lyrics, full song (style · vocal · style-weight controls), karaoke stem split, cover, extension, music video, and timestamped lyrics.
+- **Monetization built in** — subscription tiers, credit balances, daily free limits, and a transaction ledger (SQLModel).
+- **Admin console (Streamlit)** — user management, admin roles, and billing / pricing settings.
+- Throttling middleware · Dockerized.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<sub>*A Telegram bot at heart — but end to end it's the full loop of a live product: from a user's message to a monetized, delivered result.*</sub>
 
-#### [🕵️ Multimodal Deepfake Detector](https://github.com/YazanAi-Dev3/AI-DeepfakeDetector)
-Image + audio + video forensics with explainable evidence.
-`AUC 0.917 / 0.989 / 0.925`
+---
 
-</td>
-<td width="50%" valign="top">
+## Featured Projects
 
-#### [🛡️ Realtime Arabic Trust Scorer](https://github.com/YazanAi-Dev3/Realtime-Dual-Fetch-Hybrid-LLM-Trust-Scorer)
-Live dual-fetch scraping + hybrid Regex/Gemini extraction → 100-point trust score.
-`FastAPI microservice` · `Arabic`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### [📜 ArabPoet — Prosody Analyzer](https://github.com/YazanAi-Dev3/RAG-Augmented-Prosody-Analyzer)
-Triple-head AraBERT MTL (meter · rhyme · anomaly) + CATT diacritizer + local RAG.
-`PCGrad` · `~3.1K LOC microservice`
-
-</td>
-<td width="50%" valign="top">
-
-#### [🫁 Comparative XAI — Chest X-rays](https://github.com/YazanAi-Dev3/ChexPert-XAI)
-ImageNet vs RadImageNet interpretability study vs radiologist annotations.
-`Grad-CAM++` · `Best BBox IoU 0.238`
-
-</td>
-</tr>
-</table>
+| Project | What it is | Highlights |
+|---|---|---|
+| **[Burn Severity — SSL → MTL → API](https://github.com/YazanAi-Dev3/Burn-Severity-MTL-API)** | SimSiam self-supervised pre-training → dual-head multi-task ResNet50 → FastAPI | Detection **F1 0.9717** · Severity **F1 0.8723** |
+| **[Human Action Recognition (TSM)](https://github.com/YazanAi-Dev3/Human-Action-Recognition)** | Temporal Shift Module on UCF-101 with async FastAPI inference, JWT/RBAC, analytics | **92.4% Top-1 @ 27.6 FPS** — 6.7× faster than I3D |
+| **[Multimodal Deepfake Detector](https://github.com/YazanAi-Dev3/AI-DeepfakeDetector)** | Image + audio + video forensics with explainable evidence | AUC **0.917 / 0.989 / 0.925** |
+| **[Realtime Arabic Trust Scorer](https://github.com/YazanAi-Dev3/Realtime-Dual-Fetch-Hybrid-LLM-Trust-Scorer)** | Live dual-fetch scraping + hybrid Regex/Gemini extraction → 100-point trust score | Real-time FastAPI microservice · Arabic |
+| **[ArabPoet — Prosody Analyzer](https://github.com/YazanAi-Dev3/RAG-Augmented-Prosody-Analyzer)** | Triple-head AraBERT MTL (meter · rhyme · anomaly) + CATT diacritizer + local RAG | PCGrad · ~3.1K LOC microservice |
+| **[Comparative XAI — Chest X-rays](https://github.com/YazanAi-Dev3/ChexPert-XAI)** | ImageNet vs RadImageNet interpretability study vs radiologist annotations | Grad-CAM++ · best BBox IoU **0.238** |
 
 <div align="center">
 <sub>More end-to-end systems: diabetic-retinopathy dual-branch · vehicle-fault LSTM streaming · ConvNeXt nutrition MTL · Arabic contrastive sentiment · YOLOv8 accident detection · offline coding assistant — <a href="https://github.com/YazanAi-Dev3?tab=repositories">browse all repositories →</a></sub>
@@ -144,129 +113,25 @@ ImageNet vs RadImageNet interpretability study vs radiologist annotations.
 
 ---
 
-## 🛠️ Tech Arsenal
+## Tech Arsenal
 
 <div align="center">
 
-<sub>◆ Tools &nbsp;·&nbsp; ◇ Techniques & methods applied across my projects</sub>
-
-<br/><br/>
-
-<!-- ─────────────  LLMs · AGENTS · RAG  ───────────── -->
-### 🤖 LLMs · Agents · RAG
-
-![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logo=langchain&logoColor=1C3C3C)
-![Qdrant](https://img.shields.io/badge/Qdrant-0d1117?style=for-the-badge&logo=qdrant&logoColor=DC244C)
-![llama.cpp](https://img.shields.io/badge/llama.cpp_·_GGUF-0d1117?style=for-the-badge&logo=meta&logoColor=0081FB)
-![Ollama](https://img.shields.io/badge/Ollama-0d1117?style=for-the-badge&logo=ollama&logoColor=FFFFFF)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-0d1117?style=for-the-badge&logo=openai&logoColor=00A67E)
-![Gemini](https://img.shields.io/badge/Gemini-0d1117?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
-![Chainlit](https://img.shields.io/badge/Chainlit-0d1117?style=for-the-badge&logoColor=F80061)
-![Streamlit UI](https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
-
-<br/>
-
-![Hybrid Retrieval](https://img.shields.io/badge/Hybrid_Retrieval_(BGE--M3)-00f0ff?style=flat-square)
-![RRF](https://img.shields.io/badge/Reciprocal_Rank_Fusion-00f0ff?style=flat-square)
-![Reranking](https://img.shields.io/badge/Cross--Encoder_Reranking-00f0ff?style=flat-square)
-![MMR](https://img.shields.io/badge/MMR_Diversification-00f0ff?style=flat-square)
-![HyDE](https://img.shields.io/badge/HyDE-00f0ff?style=flat-square)
-![CRAG](https://img.shields.io/badge/Corrective_RAG-00f0ff?style=flat-square)
-![Groundedness](https://img.shields.io/badge/Groundedness_Verification-00f0ff?style=flat-square)
-![Semantic Cache](https://img.shields.io/badge/Semantic_Caching-00f0ff?style=flat-square)
-![Multi-Agent](https://img.shields.io/badge/Multi--Agent_(Planner·Critic·Executor)-00f0ff?style=flat-square)
-![Tool Sandboxing](https://img.shields.io/badge/Sandboxed_Tool_Use-00f0ff?style=flat-square)
-![Structured Output](https://img.shields.io/badge/Grammar--Constrained_JSON-00f0ff?style=flat-square)
-![Local LLMs](https://img.shields.io/badge/Local_LLMs_(Qwen·Gemma·Phi--2)-00f0ff?style=flat-square)
-
-<br/>
-
-<!-- ─────────────  DEEP LEARNING  ───────────── -->
-### 🧬 Deep Learning
-
-![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1117?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
-![Transformers](https://img.shields.io/badge/Transformers-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0d1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
-![XGBoost](https://img.shields.io/badge/XGBoost-0d1117?style=for-the-badge&logo=xgboost&logoColor=189FDD)
-![LightGBM](https://img.shields.io/badge/LightGBM-0d1117?style=for-the-badge&logo=microsoft&logoColor=9ACD32)
-![ONNX](https://img.shields.io/badge/ONNX_Runtime-0d1117?style=for-the-badge&logo=onnx&logoColor=FFFFFF)
-
-<br/>
-
-![Architectures](https://img.shields.io/badge/◇_ARCHITECTURES-7c3aed?style=flat-square)
-![ResNet](https://img.shields.io/badge/ResNet-7c3aed?style=flat-square)
-![DenseNet](https://img.shields.io/badge/DenseNet-7c3aed?style=flat-square)
-![ConvNeXt](https://img.shields.io/badge/ConvNeXt-7c3aed?style=flat-square)
-![CoAtNet](https://img.shields.io/badge/CoAtNet-7c3aed?style=flat-square)
-![U-Net](https://img.shields.io/badge/U--Net-7c3aed?style=flat-square)
-![TSM](https://img.shields.io/badge/TSM_(Temporal_Shift)-7c3aed?style=flat-square)
-![LSTM](https://img.shields.io/badge/LSTM_·_BiLSTM-7c3aed?style=flat-square)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-7c3aed?style=flat-square)
-
-<br/>
-
-![Training](https://img.shields.io/badge/◇_TRAINING-00f0ff?style=flat-square)
-![MTL](https://img.shields.io/badge/Multi--Task_Learning-00f0ff?style=flat-square)
-![SimSiam](https://img.shields.io/badge/SimSiam_(Self--Supervised)-00f0ff?style=flat-square)
-![SupCon](https://img.shields.io/badge/Supervised_Contrastive-00f0ff?style=flat-square)
-![PCGrad](https://img.shields.io/badge/PCGrad_Gradient_Surgery-00f0ff?style=flat-square)
-![Loss](https://img.shields.io/badge/Focal_·_Asymmetric_·_Masked_Loss-00f0ff?style=flat-square)
-![AMP](https://img.shields.io/badge/Mixed_Precision_(AMP)-00f0ff?style=flat-square)
-![Multi-GPU](https://img.shields.io/badge/Multi--GPU_(DataParallel)-00f0ff?style=flat-square)
-
-<br/>
-
-<!-- ─────────────  COMPUTER VISION  ───────────── -->
-### 👁️ Computer Vision
-
-![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
-![Albumentations](https://img.shields.io/badge/Albumentations-0d1117?style=for-the-badge&logo=albumentations&logoColor=F06292)
-![PaddleOCR](https://img.shields.io/badge/PaddleOCR-0d1117?style=for-the-badge&logo=paddlepaddle&logoColor=0062B0)
-![Pillow](https://img.shields.io/badge/Pillow-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
-
-![Segmentation](https://img.shields.io/badge/Semantic_Segmentation-7c3aed?style=flat-square)
-![Video](https://img.shields.io/badge/Video_Understanding-7c3aed?style=flat-square)
-![XAI](https://img.shields.io/badge/Grad--CAM++_·_EigenCAM_·_ScoreCAM-7c3aed?style=flat-square)
-![Forensics](https://img.shields.io/badge/ELA_·_FFT_Forensics-7c3aed?style=flat-square)
-
-<br/>
-
-<!-- ─────────────  NLP  ───────────── -->
-### 🗣️ NLP & Arabic AI
-
-![AraBERT](https://img.shields.io/badge/AraBERT-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
-![DistilBERT](https://img.shields.io/badge/DistilBERT-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
-![XLM-R](https://img.shields.io/badge/XLM--RoBERTa-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
-![SBERT](https://img.shields.io/badge/Sentence--BERT-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
-![Whisper](https://img.shields.io/badge/Whisper-0d1117?style=for-the-badge&logo=openai&logoColor=FFFFFF)
-
-![FinBERT](https://img.shields.io/badge/FinBERT--ESG-00f0ff?style=flat-square)
-![Diacritization](https://img.shields.io/badge/Arabic_Diacritization_(CATT)-00f0ff?style=flat-square)
-![Dialect](https://img.shields.io/badge/Dialect--Aware_Routing-00f0ff?style=flat-square)
-![Prosody](https://img.shields.io/badge/Prosody_·_Meter_Analysis-00f0ff?style=flat-square)
-
-<br/>
-
-<!-- ─────────────  BACKEND · MLOps  ───────────── -->
-### ⚙️ Backend · MLOps
-
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF)
-![Prometheus](https://img.shields.io/badge/Prometheus-0d1117?style=for-the-badge&logo=prometheus&logoColor=E6522C)
-![Pydantic](https://img.shields.io/badge/Pydantic-0d1117?style=for-the-badge&logo=pydantic&logoColor=E92063)
-![pytest](https://img.shields.io/badge/pytest-0d1117?style=for-the-badge&logo=pytest&logoColor=0A9EDC)
-![SQL](https://img.shields.io/badge/PostgreSQL_·_SQLite-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![Gradio](https://img.shields.io/badge/Gradio-0d1117?style=for-the-badge&logo=gradio&logoColor=F97316)
-![Streamlit](https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,fastapi,docker,githubactions,postgres,sqlite,git,linux&theme=dark" alt="Core stack" />
 
 </div>
 
+| Area | Stack &nbsp;·&nbsp; techniques applied |
+|---|---|
+| **LLMs · Agents · RAG** | LangGraph · Qdrant · llama.cpp/GGUF · Ollama · OpenRouter · Gemini · Chainlit &nbsp;—&nbsp; hybrid retrieval (BGE-M3), Reciprocal Rank Fusion, cross-encoder reranking, MMR, HyDE, Corrective RAG, sentence-level groundedness verification, semantic caching, multi-agent orchestration (planner · critic · executor), sandboxed tool use, grammar-constrained JSON, local LLMs (Qwen · Gemma · Phi-2) |
+| **Deep Learning** | PyTorch · TensorFlow · Hugging Face Transformers · scikit-learn · XGBoost · LightGBM · ONNX Runtime &nbsp;—&nbsp; ResNet, DenseNet, ConvNeXt, CoAtNet, U-Net, TSM, LSTM/BiLSTM, YOLOv8 · Multi-Task Learning, SimSiam (self-supervised), supervised contrastive, PCGrad gradient surgery, focal / asymmetric / masked loss, mixed precision (AMP), multi-GPU |
+| **Computer Vision** | OpenCV · Albumentations · PaddleOCR · Pillow &nbsp;—&nbsp; semantic segmentation, video understanding, Grad-CAM++ / EigenCAM / ScoreCAM, ELA & FFT image forensics |
+| **NLP · Arabic AI** | AraBERT · DistilBERT · XLM-RoBERTa · Sentence-BERT · Whisper · FinBERT-ESG &nbsp;—&nbsp; Arabic diacritization (CATT transformer), dialect-aware intent routing, prosody & meter analysis |
+| **Backend · MLOps** | FastAPI · Docker · GitHub Actions (CI/CD) · Prometheus · Pydantic · pytest · PostgreSQL / SQLite · Gradio · Streamlit · uv |
+
 ---
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
@@ -281,23 +146,15 @@ ImageNet vs RadImageNet interpretability study vs radiologist annotations.
 
 ---
 
-## 📫 Connect
+## Connect
 
 <div align="center">
 
-<a href="mailto:yazanaidev3@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00F0FF" alt="Email" />
-</a>
-<!-- Add your links when ready:
-<a href="https://linkedin.com/in/YOUR_HANDLE">
-  <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" />
-</a>
-<a href="https://huggingface.co/YOUR_HANDLE">
-  <img src="https://img.shields.io/badge/HuggingFace-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="HuggingFace" />
-</a>
--->
+**[yazanaidev3@gmail.com](mailto:yazanaidev3@gmail.com)** &nbsp;·&nbsp; **[GitHub](https://github.com/YazanAi-Dev3)**
 
-<br/><br/>
+<!-- Add when ready:  ·  [LinkedIn](https://linkedin.com/in/YOUR_HANDLE)  ·  [Hugging Face](https://huggingface.co/YOUR_HANDLE) -->
+
+<br/>
 
 <em>Building the next generation of intelligent systems — grounded, private, and production-ready.</em>
 
