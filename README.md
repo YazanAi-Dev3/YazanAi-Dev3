@@ -181,9 +181,13 @@ A private, offline **research & Q&A assistant** that answers from **your own doc
 
 <div align="center">
 
-**[yazanaidev3@gmail.com](mailto:yazanaidev3@gmail.com)** &nbsp;·&nbsp; **[GitHub](https://github.com/YazanAi-Dev3)**
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-0d1117?style=for-the-badge&logo=whatsapp&logoColor=25D366)](https://wa.me/963980766663)
+[![Gmail](https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:yazanaboassa223@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/YazanAi-Dev3)
 
-<!-- Add when ready:  ·  [LinkedIn](https://linkedin.com/in/YOUR_HANDLE)  ·  [Hugging Face](https://huggingface.co/YOUR_HANDLE) -->
+**WhatsApp** &nbsp;+963 980 766 663 &nbsp;·&nbsp; **Email** &nbsp;yazanaboassa223@gmail.com &nbsp;·&nbsp; yazanaidev3@gmail.com
+
+<!-- Add when ready:  ·  LinkedIn  ·  Hugging Face -->
 
 <br/>
 
