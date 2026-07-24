@@ -161,7 +161,8 @@ ImageNet vs RadImageNet interpretability study vs radiologist annotations.
 ![Ollama](https://img.shields.io/badge/Ollama-0d1117?style=for-the-badge&logo=ollama&logoColor=FFFFFF)
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-0d1117?style=for-the-badge&logo=openai&logoColor=00A67E)
 ![Gemini](https://img.shields.io/badge/Gemini-0d1117?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
-![Chainlit](https://img.shields.io/badge/Chainlit-0d1117?style=for-the-badge&logo=chainlink&logoColor=F80061)
+![Chainlit](https://img.shields.io/badge/Chainlit-0d1117?style=for-the-badge&logoColor=F80061)
+![Streamlit UI](https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
 
 <br/>
 
