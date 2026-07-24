@@ -59,10 +59,10 @@ A **server-authoritative orchestration gateway** for a real-time Arabic voice ag
 </td>
 <td width="50%" valign="top">
 
-### Local-First Agentic RAG — `v1.0.0`
+### Local-First Research Assistant — `v1.0.0`
 `private` · **~7.5K LOC + React UI · 11 test suites**
 
-A fully **local** agentic RAG system around a **≤ 4B-parameter LLM** — runs offline on 4 GB VRAM, yet ships production-grade retrieval and safety.
+A private, offline **research & Q&A assistant** that answers from **your own documents** and takes real actions in real time — web search, retrieval, tool use, and persistent memory — built as an agentic RAG system around a **≤ 4B-parameter LLM** on 4 GB VRAM, with no cloud.
 
 - **Hybrid retrieval:** BGE-M3 dense + sparse → Reciprocal Rank Fusion → cross-encoder rerank → MMR → HyDE.
 - **Corrective RAG (CRAG)** with web fallback + **sentence-level groundedness verification** — both fail *closed*.
@@ -82,13 +82,13 @@ A fully **local** agentic RAG system around a **≤ 4B-parameter LLM** — runs 
 
 | Project | What it is | Highlights |
 |---|---|---|
-| **[Burn Severity — SSL → MTL → API](https://github.com/YazanAi-Dev3/Burn-Severity-MTL-API)** | SimSiam self-supervised pre-training → dual-head multi-task ResNet50 → FastAPI | Detection **F1 0.9717** · Severity **F1 0.8723** |
-| **[Human Action Recognition (TSM)](https://github.com/YazanAi-Dev3/Human-Action-Recognition)** | Temporal Shift Module on UCF-101 with async FastAPI inference, JWT/RBAC, analytics | **92.4% Top-1 @ 27.6 FPS** — 6.7× faster than I3D |
+| **AI Music Generation Bot** · `private` | **Suno**-powered Telegram bot — generates songs, lyrics, covers, karaoke / stem splits, track extensions & music videos | **[▶ Try on Telegram](https://t.me/TestMusicV3bot)** |
+| **[Burn Detection & Severity Grading](https://github.com/YazanAi-Dev3/Burn-Severity-MTL-API)** | SimSiam self-supervised pre-training → dual-head multi-task ResNet50 → FastAPI | Detection **F1 0.9717** · Severity **F1 0.8723** |
+| **[Human Action Recognition](https://github.com/YazanAi-Dev3/Human-Action-Recognition)** | Temporal Shift Module (TSM) on UCF-101 with async FastAPI inference, JWT/RBAC, analytics | **92.4% Top-1 @ 27.6 FPS** — 6.7× faster than I3D |
 | **[Multimodal Deepfake Detector](https://github.com/YazanAi-Dev3/AI-DeepfakeDetector)** | Image + audio + video forensics with explainable evidence | AUC **0.917 / 0.989 / 0.925** |
-| **[Realtime Arabic Trust Scorer](https://github.com/YazanAi-Dev3/Realtime-Dual-Fetch-Hybrid-LLM-Trust-Scorer)** | Live dual-fetch scraping + hybrid Regex/Gemini extraction → 100-point trust score | Real-time FastAPI microservice · Arabic |
-| **[ArabPoet — Prosody Analyzer](https://github.com/YazanAi-Dev3/RAG-Augmented-Prosody-Analyzer)** | Triple-head AraBERT MTL (meter · rhyme · anomaly) + CATT diacritizer + local RAG | PCGrad · ~3.1K LOC microservice |
-| **[Comparative XAI — Chest X-rays](https://github.com/YazanAi-Dev3/ChexPert-XAI)** | ImageNet vs RadImageNet interpretability study vs radiologist annotations | Grad-CAM++ · best BBox IoU **0.238** |
-| **AI Music Generation Bot** · `private` | Telegram product powered by **Suno** (via the kie.ai API): full songs, lyrics, covers, stem/karaoke splits, extensions & music videos — async webhook backend, subscription billing, Streamlit admin dashboard | **[▶ Try on Telegram](https://t.me/TestMusicV3bot)** |
+| **[Arabic E-Commerce Trust Scorer](https://github.com/YazanAi-Dev3/Realtime-Dual-Fetch-Hybrid-LLM-Trust-Scorer)** | Live dual-fetch scraping + hybrid Regex/Gemini extraction → 100-point trust score | Real-time FastAPI microservice · Arabic |
+| **[Arabic Poetry Analyzer](https://github.com/YazanAi-Dev3/RAG-Augmented-Prosody-Analyzer)** | Triple-head AraBERT MTL (meter · rhyme · anomaly) + CATT diacritizer + local RAG | PCGrad · ~3.1K LOC microservice |
+| **[Explainable Chest X-Ray Diagnosis](https://github.com/YazanAi-Dev3/ChexPert-XAI)** | ImageNet vs RadImageNet interpretability study vs radiologist annotations | Grad-CAM++ · best BBox IoU **0.238** |
 
 <div align="center">
 <sub>More end-to-end systems: diabetic-retinopathy dual-branch · vehicle-fault LSTM streaming · ConvNeXt nutrition MTL · Arabic contrastive sentiment · YOLOv8 accident detection · offline coding assistant — <a href="https://github.com/YazanAi-Dev3?tab=repositories">browse all repositories →</a></sub>
