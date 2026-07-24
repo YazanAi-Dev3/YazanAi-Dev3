@@ -78,24 +78,6 @@ A fully **local** agentic RAG system around a **≤ 4B-parameter LLM** — runs 
 
 ---
 
-## In Production
-
-> Not the most sophisticated system here — but the one **serving real users today**. Kept private (delivered commercial work), summarized fairly below.
-
-### AI Music Generation Bot &nbsp;·&nbsp; `private`
-
-A subscription-based Telegram product that turns prompts into songs, lyrics, covers, stems, and music videos through an external generation API — wrapped in the full machinery of a real SaaS, not a throwaway script.
-
-- **Async webhook-callback architecture** — the aiogram bot submits generation jobs; a FastAPI backend receives the callbacks, processes them in the background, and streams the finished audio/video back to the user, so the bot never blocks.
-- **Eight generation flows** — lyrics, full song (style · vocal · style-weight controls), karaoke stem split, cover, extension, music video, and timestamped lyrics.
-- **Monetization built in** — subscription tiers, credit balances, daily free limits, and a transaction ledger (SQLModel).
-- **Admin console (Streamlit)** — user management, admin roles, and billing / pricing settings.
-- Throttling middleware · Dockerized.
-
-<sub>*A Telegram bot at heart — but end to end it's the full loop of a live product: from a user's message to a monetized, delivered result.*</sub>
-
----
-
 ## Featured Projects
 
 | Project | What it is | Highlights |
@@ -106,6 +88,7 @@ A subscription-based Telegram product that turns prompts into songs, lyrics, cov
 | **[Realtime Arabic Trust Scorer](https://github.com/YazanAi-Dev3/Realtime-Dual-Fetch-Hybrid-LLM-Trust-Scorer)** | Live dual-fetch scraping + hybrid Regex/Gemini extraction → 100-point trust score | Real-time FastAPI microservice · Arabic |
 | **[ArabPoet — Prosody Analyzer](https://github.com/YazanAi-Dev3/RAG-Augmented-Prosody-Analyzer)** | Triple-head AraBERT MTL (meter · rhyme · anomaly) + CATT diacritizer + local RAG | PCGrad · ~3.1K LOC microservice |
 | **[Comparative XAI — Chest X-rays](https://github.com/YazanAi-Dev3/ChexPert-XAI)** | ImageNet vs RadImageNet interpretability study vs radiologist annotations | Grad-CAM++ · best BBox IoU **0.238** |
+| **AI Music Generation Bot** · `private` | Telegram product powered by **Suno** (via the kie.ai API): full songs, lyrics, covers, stem/karaoke splits, extensions & music videos — async webhook backend, subscription billing, Streamlit admin dashboard | **[▶ Try on Telegram](https://t.me/TestMusicV3bot)** |
 
 <div align="center">
 <sub>More end-to-end systems: diabetic-retinopathy dual-branch · vehicle-fault LSTM streaming · ConvNeXt nutrition MTL · Arabic contrastive sentiment · YOLOv8 accident detection · offline coding assistant — <a href="https://github.com/YazanAi-Dev3?tab=repositories">browse all repositories →</a></sub>
@@ -119,15 +102,63 @@ A subscription-based Telegram product that turns prompts into songs, lyrics, cov
 
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,fastapi,docker,githubactions,postgres,sqlite,git,linux&theme=dark" alt="Core stack" />
 
-</div>
+<h3><img src="https://cdn.simpleicons.org/langchain/00F0FF" height="22" align="top" />&nbsp; LLMs · Agents · RAG</h3>
 
-| Area | Stack &nbsp;·&nbsp; techniques applied |
-|---|---|
-| **LLMs · Agents · RAG** | LangGraph · Qdrant · llama.cpp/GGUF · Ollama · OpenRouter · Gemini · Chainlit &nbsp;—&nbsp; hybrid retrieval (BGE-M3), Reciprocal Rank Fusion, cross-encoder reranking, MMR, HyDE, Corrective RAG, sentence-level groundedness verification, semantic caching, multi-agent orchestration (planner · critic · executor), sandboxed tool use, grammar-constrained JSON, local LLMs (Qwen · Gemma · Phi-2) |
-| **Deep Learning** | PyTorch · TensorFlow · Hugging Face Transformers · scikit-learn · XGBoost · LightGBM · ONNX Runtime &nbsp;—&nbsp; ResNet, DenseNet, ConvNeXt, CoAtNet, U-Net, TSM, LSTM/BiLSTM, YOLOv8 · Multi-Task Learning, SimSiam (self-supervised), supervised contrastive, PCGrad gradient surgery, focal / asymmetric / masked loss, mixed precision (AMP), multi-GPU |
-| **Computer Vision** | OpenCV · Albumentations · PaddleOCR · Pillow &nbsp;—&nbsp; semantic segmentation, video understanding, Grad-CAM++ / EigenCAM / ScoreCAM, ELA & FFT image forensics |
-| **NLP · Arabic AI** | AraBERT · DistilBERT · XLM-RoBERTa · Sentence-BERT · Whisper · FinBERT-ESG &nbsp;—&nbsp; Arabic diacritization (CATT transformer), dialect-aware intent routing, prosody & meter analysis |
-| **Backend · MLOps** | FastAPI · Docker · GitHub Actions (CI/CD) · Prometheus · Pydantic · pytest · PostgreSQL / SQLite · Gradio · Streamlit · uv |
+![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logo=langchain&logoColor=1C3C3C)
+![Qdrant](https://img.shields.io/badge/Qdrant-0d1117?style=for-the-badge&logo=qdrant&logoColor=DC244C)
+![llama.cpp](https://img.shields.io/badge/llama.cpp_·_GGUF-0d1117?style=for-the-badge&logo=meta&logoColor=0081FB)
+![Ollama](https://img.shields.io/badge/Ollama-0d1117?style=for-the-badge&logo=ollama&logoColor=FFFFFF)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-0d1117?style=for-the-badge&logo=openai&logoColor=00A67E)
+![Gemini](https://img.shields.io/badge/Gemini-0d1117?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
+![Chainlit](https://img.shields.io/badge/Chainlit-0d1117?style=for-the-badge&logoColor=F80061)
+
+<sub>Hybrid retrieval (BGE-M3) · Reciprocal Rank Fusion · cross-encoder reranking · MMR · HyDE · Corrective RAG · sentence-level groundedness verification · semantic caching · multi-agent orchestration (planner · critic · executor) · sandboxed tool use · local LLMs (Qwen · Gemma · Phi-2)</sub>
+
+<h3><img src="https://cdn.simpleicons.org/pytorch/00F0FF" height="22" align="top" />&nbsp; Deep Learning</h3>
+
+![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1117?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
+![Transformers](https://img.shields.io/badge/Transformers-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0d1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![XGBoost](https://img.shields.io/badge/XGBoost-0d1117?style=for-the-badge&logo=xgboost&logoColor=189FDD)
+![LightGBM](https://img.shields.io/badge/LightGBM-0d1117?style=for-the-badge&logo=microsoft&logoColor=9ACD32)
+![ONNX](https://img.shields.io/badge/ONNX_Runtime-0d1117?style=for-the-badge&logo=onnx&logoColor=FFFFFF)
+
+<sub>ResNet · DenseNet · ConvNeXt · CoAtNet · U-Net · TSM · LSTM/BiLSTM · YOLOv8 · Multi-Task Learning · SimSiam (self-supervised) · supervised contrastive · PCGrad gradient surgery · focal / asymmetric / masked loss · mixed precision (AMP) · multi-GPU</sub>
+
+<h3><img src="https://cdn.simpleicons.org/opencv/00F0FF" height="22" align="top" />&nbsp; Computer Vision</h3>
+
+![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
+![Albumentations](https://img.shields.io/badge/Albumentations-0d1117?style=for-the-badge&logo=albumentations&logoColor=F06292)
+![PaddleOCR](https://img.shields.io/badge/PaddleOCR-0d1117?style=for-the-badge&logo=paddlepaddle&logoColor=0062B0)
+![Pillow](https://img.shields.io/badge/Pillow-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
+
+<sub>Semantic segmentation · video understanding · Grad-CAM++ / EigenCAM / ScoreCAM · ELA & FFT image forensics</sub>
+
+<h3><img src="https://cdn.simpleicons.org/huggingface/00F0FF" height="22" align="top" />&nbsp; NLP · Arabic AI</h3>
+
+![AraBERT](https://img.shields.io/badge/AraBERT-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![DistilBERT](https://img.shields.io/badge/DistilBERT-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![XLM-R](https://img.shields.io/badge/XLM--RoBERTa-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![SBERT](https://img.shields.io/badge/Sentence--BERT-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![Whisper](https://img.shields.io/badge/Whisper-0d1117?style=for-the-badge&logo=openai&logoColor=FFFFFF)
+
+<sub>Arabic diacritization (CATT transformer) · dialect-aware intent routing · prosody & meter analysis · FinBERT-ESG domain tuning</sub>
+
+<h3><img src="https://cdn.simpleicons.org/fastapi/00F0FF" height="22" align="top" />&nbsp; Backend · MLOps</h3>
+
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
+![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF)
+![Prometheus](https://img.shields.io/badge/Prometheus-0d1117?style=for-the-badge&logo=prometheus&logoColor=E6522C)
+![Pydantic](https://img.shields.io/badge/Pydantic-0d1117?style=for-the-badge&logo=pydantic&logoColor=E92063)
+![pytest](https://img.shields.io/badge/pytest-0d1117?style=for-the-badge&logo=pytest&logoColor=0A9EDC)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL_·_SQLite-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![Gradio](https://img.shields.io/badge/Gradio-0d1117?style=for-the-badge&logo=gradio&logoColor=F97316)
+![Streamlit](https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
+
+</div>
 
 ---
 
