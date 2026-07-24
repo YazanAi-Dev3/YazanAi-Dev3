@@ -148,12 +148,12 @@ ImageNet vs RadImageNet interpretability study vs radiologist annotations.
 
 <div align="center">
 
-**`LANGUAGES`**
+<sub>◆ Tools &nbsp;·&nbsp; ◇ Techniques & methods applied across my projects</sub>
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
-![SQL](https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
+<br/><br/>
 
-**`LLMs · AGENTS · RAG`**
+<!-- ─────────────  LLMs · AGENTS · RAG  ───────────── -->
+### 🤖 LLMs · Agents · RAG
 
 ![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logo=langchain&logoColor=1C3C3C)
 ![Qdrant](https://img.shields.io/badge/Qdrant-0d1117?style=for-the-badge&logo=qdrant&logoColor=DC244C)
@@ -161,31 +161,105 @@ ImageNet vs RadImageNet interpretability study vs radiologist annotations.
 ![Ollama](https://img.shields.io/badge/Ollama-0d1117?style=for-the-badge&logo=ollama&logoColor=FFFFFF)
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-0d1117?style=for-the-badge&logo=openai&logoColor=00A67E)
 ![Gemini](https://img.shields.io/badge/Gemini-0d1117?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
+![Chainlit](https://img.shields.io/badge/Chainlit-0d1117?style=for-the-badge&logo=chainlink&logoColor=F80061)
 
-**`DEEP LEARNING`**
+<br/>
+
+![Hybrid Retrieval](https://img.shields.io/badge/Hybrid_Retrieval_(BGE--M3)-00f0ff?style=flat-square)
+![RRF](https://img.shields.io/badge/Reciprocal_Rank_Fusion-00f0ff?style=flat-square)
+![Reranking](https://img.shields.io/badge/Cross--Encoder_Reranking-00f0ff?style=flat-square)
+![MMR](https://img.shields.io/badge/MMR_Diversification-00f0ff?style=flat-square)
+![HyDE](https://img.shields.io/badge/HyDE-00f0ff?style=flat-square)
+![CRAG](https://img.shields.io/badge/Corrective_RAG-00f0ff?style=flat-square)
+![Groundedness](https://img.shields.io/badge/Groundedness_Verification-00f0ff?style=flat-square)
+![Semantic Cache](https://img.shields.io/badge/Semantic_Caching-00f0ff?style=flat-square)
+![Multi-Agent](https://img.shields.io/badge/Multi--Agent_(Planner·Critic·Executor)-00f0ff?style=flat-square)
+![Tool Sandboxing](https://img.shields.io/badge/Sandboxed_Tool_Use-00f0ff?style=flat-square)
+![Structured Output](https://img.shields.io/badge/Grammar--Constrained_JSON-00f0ff?style=flat-square)
+![Local LLMs](https://img.shields.io/badge/Local_LLMs_(Qwen·Gemma·Phi--2)-00f0ff?style=flat-square)
+
+<br/>
+
+<!-- ─────────────  DEEP LEARNING  ───────────── -->
+### 🧬 Deep Learning
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1117?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
 ![Transformers](https://img.shields.io/badge/Transformers-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-0d1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
 ![XGBoost](https://img.shields.io/badge/XGBoost-0d1117?style=for-the-badge&logo=xgboost&logoColor=189FDD)
+![LightGBM](https://img.shields.io/badge/LightGBM-0d1117?style=for-the-badge&logo=microsoft&logoColor=9ACD32)
+![ONNX](https://img.shields.io/badge/ONNX_Runtime-0d1117?style=for-the-badge&logo=onnx&logoColor=FFFFFF)
 
-**`COMPUTER VISION · NLP`**
+<br/>
 
-![YOLOv8](https://img.shields.io/badge/YOLOv8-0d1117?style=for-the-badge&logo=yolo&logoColor=00FFFF)
+![Architectures](https://img.shields.io/badge/◇_ARCHITECTURES-7c3aed?style=flat-square)
+![ResNet](https://img.shields.io/badge/ResNet-7c3aed?style=flat-square)
+![DenseNet](https://img.shields.io/badge/DenseNet-7c3aed?style=flat-square)
+![ConvNeXt](https://img.shields.io/badge/ConvNeXt-7c3aed?style=flat-square)
+![CoAtNet](https://img.shields.io/badge/CoAtNet-7c3aed?style=flat-square)
+![U-Net](https://img.shields.io/badge/U--Net-7c3aed?style=flat-square)
+![TSM](https://img.shields.io/badge/TSM_(Temporal_Shift)-7c3aed?style=flat-square)
+![LSTM](https://img.shields.io/badge/LSTM_·_BiLSTM-7c3aed?style=flat-square)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-7c3aed?style=flat-square)
+
+<br/>
+
+![Training](https://img.shields.io/badge/◇_TRAINING-00f0ff?style=flat-square)
+![MTL](https://img.shields.io/badge/Multi--Task_Learning-00f0ff?style=flat-square)
+![SimSiam](https://img.shields.io/badge/SimSiam_(Self--Supervised)-00f0ff?style=flat-square)
+![SupCon](https://img.shields.io/badge/Supervised_Contrastive-00f0ff?style=flat-square)
+![PCGrad](https://img.shields.io/badge/PCGrad_Gradient_Surgery-00f0ff?style=flat-square)
+![Loss](https://img.shields.io/badge/Focal_·_Asymmetric_·_Masked_Loss-00f0ff?style=flat-square)
+![AMP](https://img.shields.io/badge/Mixed_Precision_(AMP)-00f0ff?style=flat-square)
+![Multi-GPU](https://img.shields.io/badge/Multi--GPU_(DataParallel)-00f0ff?style=flat-square)
+
+<br/>
+
+<!-- ─────────────  COMPUTER VISION  ───────────── -->
+### 👁️ Computer Vision
+
 ![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
-![Whisper](https://img.shields.io/badge/Whisper-0d1117?style=for-the-badge&logo=openai&logoColor=FFFFFF)
+![Albumentations](https://img.shields.io/badge/Albumentations-0d1117?style=for-the-badge&logo=albumentations&logoColor=F06292)
+![PaddleOCR](https://img.shields.io/badge/PaddleOCR-0d1117?style=for-the-badge&logo=paddlepaddle&logoColor=0062B0)
+![Pillow](https://img.shields.io/badge/Pillow-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
+
+![Segmentation](https://img.shields.io/badge/Semantic_Segmentation-7c3aed?style=flat-square)
+![Video](https://img.shields.io/badge/Video_Understanding-7c3aed?style=flat-square)
+![XAI](https://img.shields.io/badge/Grad--CAM++_·_EigenCAM_·_ScoreCAM-7c3aed?style=flat-square)
+![Forensics](https://img.shields.io/badge/ELA_·_FFT_Forensics-7c3aed?style=flat-square)
+
+<br/>
+
+<!-- ─────────────  NLP  ───────────── -->
+### 🗣️ NLP & Arabic AI
+
 ![AraBERT](https://img.shields.io/badge/AraBERT-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
-![SHAP](https://img.shields.io/badge/SHAP_·_Grad--CAM-0d1117?style=for-the-badge&logo=databricks&logoColor=FF3621)
+![DistilBERT](https://img.shields.io/badge/DistilBERT-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![XLM-R](https://img.shields.io/badge/XLM--RoBERTa-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![SBERT](https://img.shields.io/badge/Sentence--BERT-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![Whisper](https://img.shields.io/badge/Whisper-0d1117?style=for-the-badge&logo=openai&logoColor=FFFFFF)
 
-**`BACKEND · MLOps`**
+![FinBERT](https://img.shields.io/badge/FinBERT--ESG-00f0ff?style=flat-square)
+![Diacritization](https://img.shields.io/badge/Arabic_Diacritization_(CATT)-00f0ff?style=flat-square)
+![Dialect](https://img.shields.io/badge/Dialect--Aware_Routing-00f0ff?style=flat-square)
+![Prosody](https://img.shields.io/badge/Prosody_·_Meter_Analysis-00f0ff?style=flat-square)
 
+<br/>
+
+<!-- ─────────────  BACKEND · MLOps  ───────────── -->
+### ⚙️ Backend · MLOps
+
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688)
 ![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF)
+![Prometheus](https://img.shields.io/badge/Prometheus-0d1117?style=for-the-badge&logo=prometheus&logoColor=E6522C)
+![Pydantic](https://img.shields.io/badge/Pydantic-0d1117?style=for-the-badge&logo=pydantic&logoColor=E92063)
+![pytest](https://img.shields.io/badge/pytest-0d1117?style=for-the-badge&logo=pytest&logoColor=0A9EDC)
+![SQL](https://img.shields.io/badge/PostgreSQL_·_SQLite-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
 ![Gradio](https://img.shields.io/badge/Gradio-0d1117?style=for-the-badge&logo=gradio&logoColor=F97316)
 ![Streamlit](https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
-![Prometheus](https://img.shields.io/badge/Prometheus-0d1117?style=for-the-badge&logo=prometheus&logoColor=E6522C)
 
 </div>
 
