@@ -167,16 +167,11 @@ An offline **research & Q&A assistant** that answers from **your own documents**
 
 ---
 
-## GitHub Analytics
+## Contribution Activity
 
 <div align="center">
 
-<a href="https://github.com/YazanAi-Dev3">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=YazanAi-Dev3&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f0ff&icon_color=7c3aed&text_color=c9d1d9&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YazanAi-Dev3&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f0ff&text_color=c9d1d9&langs_count=8" alt="Top Languages" />
-</a>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YazanAi-Dev3&bg_color=0d1117&color=00f0ff&line=7c3aed&point=00f0ff&area=true&area_color=7c3aed&hide_border=true" width="95%" alt="Activity Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YazanAi-Dev3&bg_color=0d1117&color=00f0ff&line=7c3aed&point=00f0ff&area=true&area_color=7c3aed&hide_border=true" width="95%" alt="Contribution activity graph" />
 
 </div>
 
