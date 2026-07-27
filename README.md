@@ -38,7 +38,7 @@ Give me a problem that has to be **accurate, auditable, and affordable at the sa
 
 ## Flagship Systems
 
-> My two largest bodies of work are **private / proprietary**. Their engineering is summarized here; architecture walkthroughs are available on request.
+> My two largest bodies of work. **The Local-First Research Assistant is fully open — code, design docs, and the evaluation harness that scores it.** The voice gateway remains proprietary; its engineering is summarized here, and an architecture walkthrough is available on request.
 
 <table>
 <tr>
@@ -59,15 +59,20 @@ A **server-authoritative orchestration gateway** for a real-time Arabic voice ag
 </td>
 <td width="50%" valign="top">
 
-### Local-First Research Assistant — `v1.0.0`
-`private` · **~7.5K LOC + React UI · 11 test suites**
+### [Local-First Research Assistant](https://github.com/YazanAi-Dev3/local-first-research-assistant) — `v1.0.0`
+**`public` · open source** · **~7.5K LOC + React UI · 11 test suites**
 
-A private, offline **research & Q&A assistant** that answers from **your own documents** and takes real actions in real time — web search, retrieval, tool use, and persistent memory — built as an agentic RAG system around a **≤ 4B-parameter LLM** on 4 GB VRAM, with no cloud.
+[![Answers correct](https://img.shields.io/badge/answers%20correct-56%2F58%20%E2%80%94%2096.6%25-2a78d6?style=flat-square)](https://github.com/YazanAi-Dev3/local-first-research-assistant)
+[![Unit tests](https://img.shields.io/badge/unit%20tests-88%2F88-2a78d6?style=flat-square)](https://github.com/YazanAi-Dev3/local-first-research-assistant/tree/main/tests/unit)
+[![VRAM](https://img.shields.io/badge/VRAM-4%20GB-1baf7a?style=flat-square)](https://github.com/YazanAi-Dev3/local-first-research-assistant)
+
+An offline **research & Q&A assistant** that answers from **your own documents** and takes real actions — web search, retrieval, tool use, persistent memory — as an agentic RAG system around a **≤ 4B-parameter LLM** on 4 GB VRAM, with no cloud and no API keys.
 
 - **Hybrid retrieval:** BGE-M3 dense + sparse → Reciprocal Rank Fusion → cross-encoder rerank → MMR → HyDE.
 - **Corrective RAG (CRAG)** with web fallback + **sentence-level groundedness verification** — both fail *closed*.
 - **Layered memory:** short-term + dual-store long-term facts + semantic answer cache with per-document invalidation.
 - **Sandboxed tools:** OS-enforced memory/time limits beneath fail-closed AST validation; full SQLite audit log.
+- **Measured, not claimed:** 56/58 golden-set answers correct with deterministic scoring — no LLM judge — plus a published probe of what it *still gets wrong*.
 - Engineered to a documented standard: **SDD · LLD · ADRs** + a living-docs workflow.
 
 <sub>*The definitive build. An earlier prototype explored a deterministic state-machine variant; **v1.0.0** is the mature, refined successor.*</sub>
@@ -186,8 +191,6 @@ A private, offline **research & Q&A assistant** that answers from **your own doc
 [![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/YazanAi-Dev3)
 
 **WhatsApp** &nbsp;+963 980 766 663 &nbsp;·&nbsp; **Email** &nbsp;yazanaboassa223@gmail.com &nbsp;·&nbsp; yazanaidev3@gmail.com
-
-<!-- Add when ready:  ·  LinkedIn  ·  Hugging Face -->
 
 <br/>
 
